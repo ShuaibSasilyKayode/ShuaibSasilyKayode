@@ -2,9 +2,11 @@
 
 ## Business Development & Growth Leader | Fintech & Mobility Specialist
 
-### 👋 About Me
+### 🔍 Ideal Roles
+Business Development Manager Global | Partnerships Lead | Head of Growth | Market Expansion Lead
 
- ### Business Development professional with 8+ years driving revenue growth, strategic partnerships, and market expansion across Pan-African fintech and crypto markets. Successfully managed 950K+ users and $10M–$30M daily transaction flows while building high-value partnerships with payment providers, banks, and regulatory bodies.
+### 👋 About Me
+### Business Development professional with 8+ years driving revenue growth, strategic partnerships, and market expansion across Pan-African fintech and crypto markets. Successfully managed 950K+ users and $10M–$30M daily transaction flows while building high-value partnerships with payment providers, banks, and regulatory bodies.
 
 ### 💼 Core BD Competencies
 
@@ -17,7 +19,6 @@
 
 ### 🎯 Key Achievements
 ### 🎯 Quantifiable BD Results
-
 *   ✅ **40% user growth** through strategic partnerships and KOL management campaigns
 *   ✅ **35% payment success rate improvement** via vendor/partner optimization
 *   ✅ **$1B+ monthly transaction volume** managed at Bybit through operational excellence
@@ -26,7 +27,6 @@
 *   ✅ **50+ influencer partnerships** executed across Twitter/X, Telegram, Discord for crypto exchanges
 
 ### 🛠️ Technical Skills
-
 ### 🛠️ Skills
 **Business Development:** Partnership negotiation | Market research | Sales pipeline | CRM (Salesforce) | Deal closing | KOL management
 **Data & Analytics:** SQL | Dune Analytics | Google Apps Script | Revenue forecasting | Partner ROI analysis
@@ -37,7 +37,6 @@ Check out my pinned repositories for operational playbooks, regulatory framework
 
 Featured Work
 ### 📂 Portfolio Highlights
-
 **Strategic Growth Projects:**
 - [pan-african-market-command](https://github.com/ShuaibSasilyKayode/pan-african-market-command) — Market intelligence framework for scaling across African corridors. Partner ROI modeling, incentive architecture, verifiable growth tracking.
 - [eukapay-gtm-groengine](https://github.com/ShuaibSasilyKayode/eukapay-gtm-onboarding-engine) — Automated merchant intake, risk-scoring, and dynamic B2B pricing pipeline.
@@ -51,4 +50,4 @@ Featured Work
 
 ---
 
-*Focused on building scalable operational infrastructure for crypto and fintech companies expanding into African markets.*
+"Business Development Manager driven — closing partnerships, driving revenue growth, and scaling mobility/fintech across Africa. Open to global BD roles at Moove, Tradefair, and growth-stage fintechs."
